@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CSV to vCard Contact Creator</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>CSV to vCard Contact Creator</h1>
+
+    <div class="input-group">
+      <label for="firstNameInput">Optional name prefix:</label>
+      <input
+        id="firstNameInput"
+        type="text"
+        placeholder="Add first name prefix"
+        autocomplete="off"
+      />
+    </div>
+
+    <div class="input-group">
+      <label for="nameFieldSelect">Select name column:</label>
+      <select id="nameFieldSelect" disabled></select>
+    </div>
+
+    <div class="input-group">
+      <label for="contactFieldSelect">Select contact column:</label>
+      <select id="contactFieldSelect" disabled></select>
+    </div>
+
+    <div class="upload-wrapper">
+      <div id="drop-area" tabindex="0">
+        <div class="upload-icon">&#8682;</div>
+        <div class="upload-text">Drag & Drop CSV or Click to Select</div>
+        <div class="upload-info">
+          CSV must have columns to map 'name' and 'contact'
+        </div>
+        <input id="csvFileInput" type="file" accept=".csv" />
+      </div>
+    </div>
+
+    <div>
+      <button id="submitBtn" disabled>Convert</button>
+      <button id="downloadBtn" style="display:none">Download vCard</button>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
